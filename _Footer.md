@@ -1,2 +1,2 @@
-# Dhruva Shaw       
-[![GitHub profile of Dhruva Shaw](https://dhruvacube.github.io/gradegiver/assets/images/GitHub-Mark.png)](https://github.com/Dhruvacube/)                [![Youtube Channel of Dhruva Shaw](https://dhruvacube.github.io/gradegiver/assets/images/Youtube.png)](https://dhruvacube.github.io/Dhruva_Shaw_Youtube_Channel_Direct.html)
+# Dhruva Shaw   
+[![Dhruva Shaw Website](https://lh3.googleusercontent.com/-u6xnz-NPYE8/AAAAAAAAAAI/AAAAAAAAAAA/AAN31DUdUGppWUjO02rmEgyvzBVnAQ5wdQ/s48-c-mo/photo.jpg)](https://dhruvacube.github.io/)  [![GitHub profile of Dhruva Shaw](https://dhruvacube.github.io/gradegiver/assets/images/GitHub-Mark.png)](https://github.com/Dhruvacube/)                [![Youtube Channel of Dhruva Shaw](https://dhruvacube.github.io/gradegiver/assets/images/Youtube.png)](https://dhruvacube.github.io/Dhruva_Shaw_Youtube_Channel_Direct.html)  
