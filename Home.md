@@ -13,6 +13,4 @@ It gives grades according to _**CBSE's**_ old _**CCE (Continuous Comprehension E
 > Made By :-
 > Dhruva Shaw                                                                             
 
-> Last Edited : 26/09/2018                                                                                          
-> Time : 12:17 am.
  
